@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IVANZOLO2004</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="fluid"></canvas>
+
+<!-- 🔴 КНОПКИ ВВЕРХУ -->
+<div class="top-buttons">
+  <button>The Verkkars</button>
+  <button>Lololoshka</button>
+  <button>IvanZolo2004</button>
+</div>
+
+<div class="container">
+  <div class="top-section">
+    <div class="unknown">UNKNOW</div>
+    <div class="title-block">
+      <h1>IVANZOLO2004</h1>
+      <p><a href="https://www.youtube.com/@IvanZolo2077/videos"> --> YouTube Channel <--</a></p>
+    </div>
+  </div>
+
+  <div class="video-box">
+     <span class="song-title">IvanZolo2004 - баобаб</span>
+    <audio controls>
+      <source src="baobab.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="video-box">
+      <span class="song-title">IvanZolo2004 - марабу</span>
+    <audio controls>
+      <source src="maraby.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="video-box">
+    <span class="song-title">IvanZolo2004 - вайперр</span>
+    <audio controls>
+      <source src="vaiperr.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="video-box">
+    <span class="song-title">IvanZolo2004 - лаванда</span>
+    <audio controls>
+      <source src="lavanda.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="video-box">
+    <span class="song-title">IvanZolo2004 - альтушка</span>
+    <audio controls>
+      <source src="altyshka.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+
+
+<script src="https://cdn.jsdelivr.net/gh/PavelDoGreat/WebGL-Fluid-Simulation/script.js"></script>
+
+<script>
+  const canvas = document.getElementById('fluid');
+  function resize() {
+    canvas.width = innerWidth;
+    canvas.height = innerHeight;
+  }
+  window.addEventListener('resize', resize);
+  resize();
+</script>
+
+</body>
+</html>
